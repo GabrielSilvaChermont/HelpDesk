@@ -1,0 +1,24 @@
+[
+  {
+    "id": "3",
+    "usuario": "usuario",
+    "data": "30/11/2026 10:36",
+    "titulo": "Computador sem acesso a internet",
+    "descricao": "O computador apresenta um erro ao tentar a internet. asdawdasd",
+    "categoria": "Internet / Rede",
+    "status": "Finalizado",
+    "prioridade": "Alta",
+    "historico": ""
+  },
+  {
+    "id": "5",
+    "usuario": "usuario",
+    "data": "30/11/2026 11:50",
+    "titulo": "Computador sem acesso à internet",
+    "descricao": "O computador apresenta um erro ao tentar acessar a internet. Já reiniciei o equipamento, mas o problema continua. oi",
+    "categoria": "Internet / Rede",
+    "status": "Finalizado",
+    "prioridade": "Média",
+    "historico": ""
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "chamado": "3",
+    "autor": "usuario",
+    "data": "30/11/2026 10:46",
+    "texto": "oi",
+    "imagem": ""
+  },
+  {
+    "chamado": "3",
+    "autor": "usuario",
+    "data": "30/11/2026 10:46",
+    "texto": "preciso da imagem do erro",
+    "imagem": ""
+  },
+  {
+    "chamado": "3",
+    "autor": "tecnico",
+    "data": "30/11/2026 10:47",
+    "texto": "segue erro:",
+    "imagem": "6cefe46b-e3b7-416f-8da8-90aff662d52f.jpg"
+  },
+  {
+    "chamado": "3",
+    "autor": "usuario",
+    "data": "30/11/2026 10:52",
+    "texto": "ok",
+    "imagem": ""
+  },
+  {
+    "chamado": "5",
+    "autor": "tecnico",
+    "data": "30/11/2026 12:00",
+    "texto": "oi",
+    "imagem": ""
+  },
+  {
+    "chamado": "5",
+    "autor": "usuario",
+    "data": "30/11/2026 12:00",
+    "texto": "oi",
+    "imagem": ""
+  },
+  {
+    "chamado": "5",
+    "autor": "tecnico",
+    "data": "30/11/2026 12:01",
+    "texto": "",
+    "imagem": "c6119303-56c5-4ea8-b03e-1b46c25ab6c6.jpg"
+  }
+]
